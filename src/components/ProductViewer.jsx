@@ -48,7 +48,7 @@ function ProductViewer() {
                 ><p>16"</p></div>
         </div>
 
-        <p className="text-white text-4xl">Render Canvas</p>
+       
       </div>   
     </div>
 
